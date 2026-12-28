@@ -1,5 +1,7 @@
 # payment-dedupe
 
+[![npm](https://img.shields.io/npm/v/payment-dedupe)](https://www.npmjs.com/package/payment-dedupe) [![license](https://img.shields.io/npm/l/payment-dedupe)](https://github.com/neerajroshan6/payment-dedupe/blob/main/LICENSE) [![node](https://img.shields.io/node/v/payment-dedupe)](https://www.npmjs.com/package/payment-dedupe) [![GitHub](https://img.shields.io/badge/GitHub-neerajroshan6%2Fpayment--dedupe-181717?logo=github)](https://github.com/neerajroshan6/payment-dedupe)
+
 Stops duplicate payment webhooks from Razorpay, Paytm and Cashfree from being processed twice. It verifies the signature, derives an idempotency key per event, and claims that key in Redis or Postgres before your handler runs.
 
 Gateways redeliver webhooks on timeouts and non-2xx responses, and sometimes send the same event twice anyway. Without a shared lock, two app instances can both mark the same order paid, issue the same policy or send the same payout.

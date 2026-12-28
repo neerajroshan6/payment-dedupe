@@ -1,6 +1,6 @@
 {
   "name": "payment-dedupe",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Blocks duplicate payment webhooks from Razorpay, Paytm and Cashfree with signature checks, idempotency keys and Redis or Postgres locks.",
   "license": "MIT",
   "type": "module",

@@ -95,6 +95,14 @@ To run the Redis integration suite, point `REDIS_URL` at a disposable instance. 
 - `onEvent` receives keys and outcomes, never payloads. Webhook payloads can carry payer name, VPA, phone and email, which are personal data under the DPDP Act 2023. Keep them out of logs.
 - Keep the Redis and Postgres used here in the same region as the rest of your payment data. RBI's payment data storage directive requires payment system data to be stored in India.
 
+## Releasing
+
+Releases run from GitHub Actions with [changesets](https://github.com/changesets/changesets) and npm trusted publishing. Nobody publishes from a laptop, and there is no npm token in the repo.
+
+1. With your change, run `npx changeset`, pick patch, minor or major, describe the change, and commit the generated file.
+2. On push to `main`, the Release workflow opens or updates a "chore: version packages" PR with the version bump and CHANGELOG entry.
+3. Merging that PR publishes to npm with provenance and creates a GitHub release.
+
 ## License
 
 MIT

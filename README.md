@@ -1,6 +1,6 @@
 # payment-dedupe
 
-[![npm](https://img.shields.io/npm/v/payment-dedupe)](https://www.npmjs.com/package/payment-dedupe) [![license](https://img.shields.io/npm/l/payment-dedupe)](https://github.com/neerajroshan6/payment-dedupe/blob/main/LICENSE) [![node](https://img.shields.io/node/v/payment-dedupe)](https://www.npmjs.com/package/payment-dedupe) [![GitHub](https://img.shields.io/badge/GitHub-neerajroshan6%2Fpayment--dedupe-181717?logo=github)](https://github.com/neerajroshan6/payment-dedupe)
+[![CI](https://github.com/neerajroshan6/payment-dedupe/actions/workflows/ci.yml/badge.svg)](https://github.com/neerajroshan6/payment-dedupe/actions/workflows/ci.yml) [![npm](https://img.shields.io/npm/v/payment-dedupe)](https://www.npmjs.com/package/payment-dedupe) [![license](https://img.shields.io/npm/l/payment-dedupe)](https://github.com/neerajroshan6/payment-dedupe/blob/main/LICENSE) [![node](https://img.shields.io/node/v/payment-dedupe)](https://www.npmjs.com/package/payment-dedupe) [![GitHub](https://img.shields.io/badge/GitHub-neerajroshan6%2Fpayment--dedupe-181717?logo=github)](https://github.com/neerajroshan6/payment-dedupe)
 
 Stops duplicate payment webhooks from Razorpay, Paytm and Cashfree from being processed twice. It verifies the signature, derives an idempotency key per event, and claims that key in Redis or Postgres before your handler runs.
 

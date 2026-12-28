@@ -83,5 +83,14 @@
     "express": {
       "optional": true
     }
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/neerajroshan6/payment-dedupe.git"
+  },
+  "homepage": "https://github.com/neerajroshan6/payment-dedupe#readme",
+  "bugs": {
+    "url": "https://github.com/neerajroshan6/payment-dedupe/issues"
+  },
+  "author": "neerajroshan6"
 }
